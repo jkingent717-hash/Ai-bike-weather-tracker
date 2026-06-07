@@ -1,0 +1,6 @@
+{
+  "name": "Bike Weather Tracker",
+  "description": "Track weather conditions in your area, customize riding preferences, and receive intelligent recommendations on whether it's safe and enjoyable to ride your bike.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
